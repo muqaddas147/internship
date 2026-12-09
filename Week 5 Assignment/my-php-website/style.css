@@ -1,0 +1,274 @@
+
+/* 1. Basic page settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6fb;
+    color: #263247;
+    line-height: 1.6;
+}
+
+
+/* 2. Website header */
+.site-header {
+    background-color: #172554;
+    padding: 20px 8%;
+}
+
+.header-content {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #93c5fd;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #93c5fd;
+}
+
+
+/* 3. Main page container */
+.container {
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+
+/* 4. Grade report card */
+.grade-card {
+    background-color: white;
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+
+/* 5. Page heading */
+.page-heading {
+    margin-bottom: 30px;
+}
+
+.eyebrow {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.page-heading h1 {
+    font-size: 30px;
+    color: #172554;
+    margin-bottom: 8px;
+}
+
+.description {
+    color: #64748b;
+    font-size: 15px;
+}
+
+
+/* 6. Table design */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+thead {
+    background-color: #172554;
+    color: white;
+}
+
+th,
+td {
+    padding: 16px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+td {
+    font-size: 14px;
+}
+
+tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+.student-name {
+    font-weight: bold;
+    color: #172554;
+}
+
+
+/* 7. Grade badges */
+.grade-badge {
+    display: inline-block;
+    min-width: 35px;
+    padding: 5px 10px;
+    border-radius: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.grade-a {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.grade-b {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+}
+
+.grade-c {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.grade-d {
+    background-color: #ffedd5;
+    color: #c2410c;
+}
+
+.grade-f {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+
+/* 8. Pass and fail labels */
+.pass {
+    color: #15803d;
+    font-weight: bold;
+}
+
+.fail {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+
+/* 9. Class average section */
+.average-section {
+    margin-top: 30px;
+    padding: 25px;
+    background-color: #eff6ff;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.average-label {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.average-section h2 {
+    color: #172554;
+    font-size: 35px;
+    margin-top: 5px;
+}
+
+.average-section h2 span {
+    color: #64748b;
+    font-size: 17px;
+}
+
+.student-count {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.count-number {
+    color: #172554;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.count-label {
+    color: #64748b;
+    font-size: 13px;
+}
+
+
+/* 10. Website footer */
+.site-footer {
+    background-color: #172554;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 22px 15px;
+    font-size: 13px;
+}
+
+.site-footer p + p {
+    margin-top: 4px;
+}
+
+
+/* 11. Mobile responsive design */
+@media (max-width: 650px) {
+
+    .container {
+        margin: 25px auto;
+        padding: 0 12px;
+    }
+
+    .grade-card {
+        padding: 20px 14px;
+    }
+
+    .page-heading h1 {
+        font-size: 24px;
+    }
+
+    th,
+    td {
+        padding: 12px 10px;
+        font-size: 12px;
+    }
+
+    .average-section {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
